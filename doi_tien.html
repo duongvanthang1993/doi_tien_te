@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>doitien</title>
+</head>
+<body>
+<h2>ung dung chuyen doi tien tej</h2>
+<form>
+<table>
+    <tr>
+        <th>amout</th>
+        <th> from currency</th>
+        <th>to cureency</th>
+        <th></th>
+    </tr>
+
+    <tr>
+        <td> <input type="number" id="tinhtien"></td>
+        <td>
+            <select id="from_currency">
+
+                <option value="vietnam">vietnam</option>
+                <option value="hoaky">hoaky</option>
+
+            </select>
+        </td>
+
+        <td>
+            <select id="to_currency">
+                <option value="VND">VND</option>
+                <option value="USA">USA</option>
+
+            </select>
+        </td>
+        <td>
+            <button type="button" onclick="tinh_tien()">convert</button>
+        </td>
+    </tr>
+
+
+</table>
+</form>
+<p id="tinh_tien">result</p>
+<script src="tinh_tien.js"></script>
+
+</body>
+</html>
